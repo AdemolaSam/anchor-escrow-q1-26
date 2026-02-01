@@ -1,0 +1,35 @@
+[2026-02-01--05-54-15 INFO actix_server::builder] starting 5 workers
+[2026-02-01--05-54-15 INFO actix_server::server] Tokio runtime found; starting in existing Tokio runtime
+[2026-02-01--05-54-15 INFO actix_server::server] starting service: "actix-web-service-127.0.0.1:18488", workers: 5, listening on: 127.0.0.1:18488
+[2026-02-01--05-54-16 INFO parity_ws] Listening for new connections on 127.0.0.1:8900.
+[2026-02-01--05-54-22 INFO txtx::svm::deploy_program] [Recovery Instructions] - An ephemeral authority account will be created and funded to write to the buffer account.
+[2026-02-01--05-54-22 INFO txtx::svm::deploy_program] [Recovery Instructions] - Please save the following information in case the deployment fails and the account needs to be recovered:
+[2026-02-01--05-54-22 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority public key: Hbc3dPSNvTXgTF4xbxXsjk1rXnfz1kmhxrvJ1qBZieFf
+[2026-02-01--05-54-22 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority secret key: [111, 162, 103, 180, 201, 10, 14, 195, 38, 58, 165, 134, 205, 0, 127, 166, 111, 89, 52, 130, 195, 178, 114, 135, 198, 224, 184, 40, 27, 240, 5, 41, 246, 152, 93, 58, 170, 204, 218, 71, 124, 83, 239, 129, 189, 5, 190, 129, 239, 223, 220, 246, 28, 243, 211, 176, 22, 228, 255, 35, 64, 202, 143, 46]
+[2026-02-01--05-54-22 INFO txtx::svm::deploy_program] Account Created - Ephemeral authority account created and funded to write to buffer
+[2026-02-01--05-54-22 INFO txtx::svm::deploy_program] [Recovery Instructions] - Creating program buffer account at pubkey 2gazmoDgBvQXZzUG2s12whq9mq9qYsFqMUZQ5pK9k7WU
+[2026-02-01--05-54-22 INFO txtx::svm::deploy_program] Account Created - Program buffer account created
+[2026-02-01--05-54-42 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:39854.
+[2026-02-01--05-54-48 INFO txtx::svm::deploy_program] Buffer Ready - Writing to buffer account is complete
+[2026-02-01--05-54-48 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:45732.
+[2026-02-01--05-54-49 ERROR txtx::svm::send_transaction] Failed - Failed to broadcast transaction
+[2026-02-01--05-54-49 ERROR txtx::svm::send_transaction] Failed - error: unable to send and confirm transaction (RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x0: 3 log messages:
+Program 11111111111111111111111111111111 invoke [1]
+Create Account: account Address { address: BDHTSQJj4NAHYeoG1U6JVxf1iuUbqe6SHwBJYwLcVcMC, base: None } already in use
+Program 11111111111111111111111111111111 failed: custom program error: 0x0; 3 log messages:
+  Program 11111111111111111111111111111111 invoke [1]
+  Create Account: account Address { address: BDHTSQJj4NAHYeoG1U6JVxf1iuUbqe6SHwBJYwLcVcMC, base: None } already in use
+  Program 11111111111111111111111111111111 failed: custom program error: 0x0
+)
+[2026-02-01--05-54-56 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:52368.
+[2026-02-01--05-54-58 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:52380.
+[2026-02-01--05-57-33 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:46330.
+[2026-02-01--06-00-48 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:52986.
+[2026-02-01--06-00-51 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:53000.
+[2026-02-01--06-00-58 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:46118.
+[2026-02-01--06-01-43 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--06-01-43 INFO actix_server::accept] accept thread stopped
+[2026-02-01--06-01-43 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--06-01-43 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--06-01-43 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--06-01-43 INFO actix_server::worker] shutting down idle worker

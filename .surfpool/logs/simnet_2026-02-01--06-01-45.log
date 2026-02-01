@@ -1,0 +1,21 @@
+[2026-02-01--06-01-46 INFO actix_server::builder] starting 5 workers
+[2026-02-01--06-01-46 INFO actix_server::server] Tokio runtime found; starting in existing Tokio runtime
+[2026-02-01--06-01-46 INFO actix_server::server] starting service: "actix-web-service-127.0.0.1:18488", workers: 5, listening on: 127.0.0.1:18488
+[2026-02-01--06-01-46 INFO parity_ws] Listening for new connections on 127.0.0.1:8900.
+[2026-02-01--06-01-52 INFO txtx::svm::deploy_program] [Recovery Instructions] - An ephemeral authority account will be created and funded to write to the buffer account.
+[2026-02-01--06-01-52 INFO txtx::svm::deploy_program] [Recovery Instructions] - Please save the following information in case the deployment fails and the account needs to be recovered:
+[2026-02-01--06-01-52 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority public key: 2AWaFotWAg8kckcdSdNKqYNwUXDgQabPiPpQChSwWy7M
+[2026-02-01--06-01-52 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority secret key: [216, 29, 53, 144, 53, 152, 150, 191, 118, 211, 18, 113, 28, 91, 202, 126, 112, 216, 240, 147, 141, 135, 144, 147, 167, 49, 116, 160, 227, 168, 132, 150, 17, 75, 90, 89, 13, 23, 147, 158, 215, 73, 39, 157, 114, 218, 160, 51, 220, 65, 16, 98, 20, 1, 166, 2, 88, 245, 211, 99, 69, 149, 0, 88]
+[2026-02-01--06-01-52 INFO txtx::svm::deploy_program] Account Created - Ephemeral authority account created and funded to write to buffer
+[2026-02-01--06-01-52 INFO txtx::svm::deploy_program] [Recovery Instructions] - Creating program buffer account at pubkey MoDtcgq4XdUn76w54kfc3CfsvEdUVFphjJ5QXndunS8
+[2026-02-01--06-01-52 INFO txtx::svm::deploy_program] Account Created - Program buffer account created
+[2026-02-01--06-02-04 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:39414.
+[2026-02-01--06-02-05 INFO txtx::svm::deploy_program] Buffer Ready - Writing to buffer account is complete
+[2026-02-01--06-02-06 INFO txtx::svm::deploy_program] Program Created - Program BDHTSQJj4NAHYeoG1U6JVxf1iuUbqe6SHwBJYwLcVcMC has been deployed
+[2026-02-01--06-02-07 INFO txtx::svm::deploy_program] Complete - Ephemeral authority account closed and leftover funds returned to payer
+[2026-02-01--06-02-18 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--06-02-18 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--06-02-18 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--06-02-18 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--06-02-18 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--06-02-18 INFO actix_server::accept] accept thread stopped

@@ -1,0 +1,15 @@
+[2026-02-01--05-35-58 INFO actix_server::builder] starting 5 workers
+[2026-02-01--05-35-58 INFO actix_server::server] Tokio runtime found; starting in existing Tokio runtime
+[2026-02-01--05-35-58 INFO actix_server::server] starting service: "actix-web-service-127.0.0.1:18488", workers: 5, listening on: 127.0.0.1:18488
+[2026-02-01--05-36-00 INFO parity_ws] Listening for new connections on 127.0.0.1:8900.
+[2026-02-01--05-36-54 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:55372.
+[2026-02-01--05-37-58 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:47294.
+[2026-02-01--05-38-04 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:47306.
+[2026-02-01--05-38-04 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:47310.
+[2026-02-01--05-50-49 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:46580.
+[2026-02-01--05-54-09 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--05-54-09 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--05-54-09 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--05-54-09 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--05-54-09 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--05-54-09 INFO actix_server::accept] accept thread stopped
